@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherApp_DI", "WeatherApp_DI.csproj", "{B1D4596C-116F-4631-8C61-A9B18481742D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceContracts", "..\ServiceContracts\ServiceContracts.csproj", "{E04EF51B-6DFF-4174-82E5-8C240921A69D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Services", "..\Services\Services.csproj", "{BB66D8CC-A0D3-4F8D-BC3D-E551FFE35ACD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Models", "..\Models\Models.csproj", "{5685FC61-B059-4780-9332-C774A09E2FB4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1D4596C-116F-4631-8C61-A9B18481742D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1D4596C-116F-4631-8C61-A9B18481742D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1D4596C-116F-4631-8C61-A9B18481742D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1D4596C-116F-4631-8C61-A9B18481742D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E04EF51B-6DFF-4174-82E5-8C240921A69D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E04EF51B-6DFF-4174-82E5-8C240921A69D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E04EF51B-6DFF-4174-82E5-8C240921A69D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E04EF51B-6DFF-4174-82E5-8C240921A69D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB66D8CC-A0D3-4F8D-BC3D-E551FFE35ACD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB66D8CC-A0D3-4F8D-BC3D-E551FFE35ACD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB66D8CC-A0D3-4F8D-BC3D-E551FFE35ACD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB66D8CC-A0D3-4F8D-BC3D-E551FFE35ACD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5685FC61-B059-4780-9332-C774A09E2FB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5685FC61-B059-4780-9332-C774A09E2FB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5685FC61-B059-4780-9332-C774A09E2FB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5685FC61-B059-4780-9332-C774A09E2FB4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01C1A368-9BE0-4A91-8344-516D55AB06E6}
+	EndGlobalSection
+EndGlobal

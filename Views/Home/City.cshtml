@@ -1,0 +1,24 @@
+﻿@using Models;
+@model CityWeather;
+@{
+    ViewBag.Title = "City Forecast";
+}
+
+<div class="margin-top-200 margin-left">
+    <div class="flex">
+        <div class="box cursor-pointer w-50">
+            <div class="flex-borderless">
+                <div class="w-50">
+                    <h3>@Model.CityName</h3>
+                    <h4>@Model.DateAndTime.ToString("hh:mm tt")</h4>
+
+                </div>
+                <div class="w-50 border-left">
+                    <h2>@Model.TemperatureFahrenheit<sup class="text-grey">&#8457</sup></h2>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <a href="/">Back to Home</a>
+</div>
